@@ -1,0 +1,99 @@
+﻿id,jenis,bab,depan,cara_baca,romaji,arti,contoh,arti_contoh,catatan,status
+GOI-001,GOI,1,わたし,わたし,watashi,saya,わたしは がくせいです。,Saya adalah pelajar/mahasiswa.,Kanji: 私,NONAKTIF
+GOI-002,GOI,1,あなた,あなた,anata,"Anda, kamu",あなたは せんせいですか。,Apakah Anda seorang guru?,Sebaiknya jangan dipakai untuk menyapa atasan/guru; pakai nama + さん.,NONAKTIF
+GOI-003,GOI,1,先生,せんせい,sensei,"guru, dosen",やまださんは せんせいです。,Pak/Ibu Yamada adalah guru.,"Dipakai untuk orang lain, bukan untuk profesi diri sendiri (diri sendiri: 教師 きょうし).",NONAKTIF
+GOI-004,GOI,1,学生,がくせい,gakusei,"pelajar, mahasiswa",サントスさんは がくせいです。,Santos adalah mahasiswa.,,NONAKTIF
+GOI-005,GOI,1,会社員,かいしゃいん,kaishain,karyawan perusahaan,わたしは かいしゃいんです。,Saya karyawan perusahaan.,,NONAKTIF
+GOI-006,GOI,1,銀行員,ぎんこういん,ginkōin,pegawai bank,あの ひとは ぎんこういんです。,Orang itu adalah pegawai bank.,,NONAKTIF
+GOI-007,GOI,1,医者,いしゃ,isha,dokter,タワポンさんは いしゃです。,Tawapon adalah dokter.,,NONAKTIF
+GOI-008,GOI,1,エンジニア,エンジニア,enjinia,"insinyur, teknisi",ワットさんは エンジニアです。,Watt adalah insinyur.,Ditulis katakana (kata serapan).,NONAKTIF
+GOI-009,GOI,1,大学,だいがく,daigaku,universitas,わたしは だいがくの がくせいです。,Saya mahasiswa universitas.,,NONAKTIF
+GOI-010,GOI,1,病院,びょういん,byōin,rumah sakit,あそこは びょういんです。,Di sana adalah rumah sakit.,,NONAKTIF
+GOI-011,GOI,1,だれ,だれ,dare,siapa,あの ひとは だれですか。,Orang itu siapa?,Kanji: 誰 (jarang ditulis). Sopan: どなた。,NONAKTIF
+GOI-012,GOI,1,～歳,～さい,～sai,～tahun (usia),わたしは 25さいです。,Saya berusia 25 tahun.,"Khusus: 1歳 いっさい, 8歳 はっさい, 10歳 じゅっさい, 20歳 はたち.",NONAKTIF
+GOI-013,GOI,1,～人,～じん,～jin,orang (bangsa/negara),わたしは インドネシアじんです。,Saya orang Indonesia.,Dipakai setelah nama negara.,NONAKTIF
+GOI-014,GOI,2,これ,これ,kore,ini (dekat pembicara),これは ほんです。,Ini adalah buku.,,NONAKTIF
+GOI-015,GOI,2,それ,それ,sore,itu (dekat lawan bicara),それは かさですか。,Apakah itu payung?,,NONAKTIF
+GOI-016,GOI,2,あれ,あれ,are,itu (jauh dari keduanya),あれは わたしの くるまです。,Itu adalah mobil saya.,,NONAKTIF
+GOI-017,GOI,2,本,ほん,hon,buku,これは にほんごの ほんです。,Ini adalah buku bahasa Jepang.,,NONAKTIF
+GOI-018,GOI,2,辞書,じしょ,jisho,kamus,これは にほんごの じしょです。,Ini adalah kamus bahasa Jepang.,,NONAKTIF
+GOI-019,GOI,2,新聞,しんぶん,shinbun,koran,それは にほんの しんぶんです。,Itu adalah koran Jepang.,,NONAKTIF
+GOI-020,GOI,2,かばん,かばん,kaban,tas,これは わたしの かばんです。,Ini adalah tas saya.,,NONAKTIF
+GOI-021,GOI,2,傘,かさ,kasa,payung,あれは だれの かさですか。,Itu payung siapa?,,NONAKTIF
+GOI-022,GOI,2,時計,とけい,tokei,jam (dinding/tangan),これは カリナさんの とけいです。,Ini adalah jam milik Karina.,,NONAKTIF
+GOI-023,GOI,2,車,くるま,kuruma,mobil,あれは ミラーさんの くるまです。,Itu adalah mobil Miller.,,NONAKTIF
+GOI-024,GOI,2,えんぴつ,えんぴつ,enpitsu,pensil,これは えんぴつです。,Ini adalah pensil.,Kanji: 鉛筆 (jarang dipakai).,NONAKTIF
+GOI-025,GOI,2,かぎ,かぎ,kagi,kunci,これは わたしの かぎです。,Ini adalah kunci saya.,,NONAKTIF
+GOI-026,GOI,3,ここ,ここ,koko,di sini,ここは わたしの うちです。,Di sini adalah rumah saya.,Kelompok: ここ-そこ-あそこ-どこ.,NONAKTIF
+GOI-027,GOI,3,そこ,そこ,soko,di situ (dekat lawan bicara),そこは きょうしつですか。,Apakah di situ ruang kelas?,,NONAKTIF
+GOI-028,GOI,3,あそこ,あそこ,asoko,di sana (jauh dari keduanya),あそこは びょういんです。,Di sana adalah rumah sakit.,,NONAKTIF
+GOI-029,GOI,3,どこ,どこ,doko,di mana,しょくどうは どこですか。,Kantin di mana?,Bentuk sopan: どちら.,NONAKTIF
+GOI-030,GOI,3,教室,きょうしつ,kyōshitsu,ruang kelas,きょうしつは あそこです。,Ruang kelas ada di sana.,,NONAKTIF
+GOI-031,GOI,3,食堂,しょくどう,shokudō,"kantin, ruang makan",ここは しょくどうです。,Di sini adalah kantin.,,NONAKTIF
+GOI-032,GOI,3,トイレ,トイレ,toire,toilet,トイレは あそこです。,Toilet ada di sana.,Ditulis katakana.,NONAKTIF
+GOI-033,GOI,3,階段,かいだん,kaidan,tangga,かいだんは そこです。,Tangga ada di situ.,,NONAKTIF
+GOI-034,GOI,3,うち,うち,uchi,rumah,わたしの うちは あそこです。,Rumah saya ada di sana.,Kanji: 家.,NONAKTIF
+GOI-035,GOI,3,国,くに,kuni,"negara, tanah air",わたしの くには インドネシアです。,Negara saya adalah Indonesia.,,NONAKTIF
+GOI-036,GOI,3,いくら,いくら,ikura,berapa (harga),この とけいは いくらですか。,Jam ini berapa harganya?,,NONAKTIF
+GOI-037,GOI,4,起きます,おきます,okimasu,bangun,まいあさ 6じに おきます。,Setiap pagi saya bangun jam 6.,Bentuk kamus: おきる (kelas verba II).,NONAKTIF
+GOI-038,GOI,4,寝ます,ねます,nemasu,tidur,まいばん 11じに ねます。,Setiap malam saya tidur jam 11.,,NONAKTIF
+GOI-039,GOI,4,働きます,はたらきます,hatarakimasu,bekerja,9じから 5じまで はたらきます。,Saya bekerja dari jam 9 sampai jam 5.,,NONAKTIF
+GOI-040,GOI,4,休みます,やすみます,yasumimasu,istirahat; libur; tidak masuk,にちようびは やすみます。,Hari Minggu saya libur.,Juga dipakai untuk izin tidak masuk kerja/sekolah.,NONAKTIF
+GOI-041,GOI,4,勉強します,べんきょうします,benkyō shimasu,belajar,まいにち べんきょうします。,Saya belajar setiap hari.,,NONAKTIF
+GOI-042,GOI,4,終わります,おわります,owarimasu,"selesai, berakhir",かいぎは 3じに おわります。,Rapat selesai jam 3.,Lawan kata: はじまります (mulai).,NONAKTIF
+GOI-043,GOI,4,今,いま,ima,sekarang,いま 3じです。,Sekarang jam 3.,,NONAKTIF
+GOI-044,GOI,4,午前,ごぜん,gozen,pagi (AM),ごぜん 9じです。,Jam 9 pagi.,Diletakkan sebelum jam.,NONAKTIF
+GOI-045,GOI,4,午後,ごご,gogo,siang/sore/malam (PM),ごご 2じです。,Jam 2 siang.,Diletakkan sebelum jam.,NONAKTIF
+GOI-046,GOI,4,毎日,まいにち,mainichi,setiap hari,まいにち 7じに おきます。,Setiap hari saya bangun jam 7.,Tidak memakai partikel に.,NONAKTIF
+GOI-047,GOI,4,昨日,きのう,kinō,kemarin,きのうは やすみでした。,Kemarin libur.,Perhatikan panjang vokal: きのう.,NONAKTIF
+GOI-048,GOI,4,明日,あした,ashita,besok,あしたは やすみです。,Besok libur.,,NONAKTIF
+GOI-049,GOI,5,行きます,いきます,ikimasu,pergi,あした だいがくへ いきます。,Besok saya pergi ke universitas.,"Partikel へ dibaca ""e"".",NONAKTIF
+GOI-050,GOI,5,来ます,きます,kimasu,datang,ともだちは あした きます。,Teman akan datang besok.,Kata kerja tak beraturan (kuru).,NONAKTIF
+GOI-051,GOI,5,帰ります,かえります,kaerimasu,"pulang, kembali",6じに うちへ かえります。,Saya pulang ke rumah jam 6.,,NONAKTIF
+GOI-052,GOI,5,学校,がっこう,gakkō,sekolah,まいにち がっこうへ いきます。,Setiap hari saya pergi ke sekolah.,Perhatikan huruf kecil っ (konsonan ganda).,NONAKTIF
+GOI-053,GOI,5,駅,えき,eki,stasiun,えきへ いきます。,Saya pergi ke stasiun.,,NONAKTIF
+GOI-054,GOI,5,電車,でんしゃ,densha,kereta listrik,でんしゃで かいしゃへ いきます。,Saya pergi ke kantor naik kereta listrik.,,NONAKTIF
+GOI-055,GOI,5,地下鉄,ちかてつ,chikatetsu,"kereta bawah tanah, subway",ちかてつで がっこうへ いきます。,Saya pergi ke sekolah naik subway.,,NONAKTIF
+GOI-056,GOI,5,飛行機,ひこうき,hikōki,pesawat terbang,ひこうきで インドネシアへ かえります。,Saya pulang ke Indonesia naik pesawat.,,NONAKTIF
+GOI-057,GOI,5,友達,ともだち,tomodachi,teman,ともだちと いきます。,Saya pergi bersama teman.,,NONAKTIF
+GOI-058,GOI,5,家族,かぞく,kazoku,keluarga,かぞくと うちへ かえります。,Saya pulang ke rumah bersama keluarga.,,NONAKTIF
+GOI-059,GOI,5,いつ,いつ,itsu,kapan,いつ にほんへ いきますか。,Kapan Anda pergi ke Jepang?,,NONAKTIF
+GOI-060,GOI,5,誕生日,たんじょうび,tanjōbi,hari ulang tahun,たんじょうびは 5がつ 3かです。,Ulang tahun saya tanggal 3 Mei.,5月3日 = ごがつ みっか.,NONAKTIF
+KJ-001,KANJI,1,私,On: シ / Kun: わたし,shi / watashi,"saya, pribadi",私 (わたし),saya,Di MNN sering ditulis kana: わたし.,NONAKTIF
+KJ-002,KANJI,1,学,On: ガク / Kun: まな-ぶ,gaku / mana-bu,belajar,学生 (がくせい) / 大学 (だいがく),pelajar / universitas,,NONAKTIF
+KJ-003,KANJI,1,生,"On: セイ, ショウ / Kun: い-きる, う-まれる, なま","sei, shō / i-kiru, u-mareru, nama","hidup, lahir, mentah",先生 (せんせい) / 学生 (がくせい),guru / pelajar,Banyak bacaan; hafalkan lewat kosakata.,NONAKTIF
+KJ-004,KANJI,1,先,On: セン / Kun: さき,sen / saki,"terdahulu, depan",先生 (せんせい) / 先週 (せんしゅう),guru / minggu lalu,,NONAKTIF
+KJ-005,KANJI,1,会,On: カイ / Kun: あ-う,kai / a-u,"bertemu, pertemuan",会社 (かいしゃ) / 会議 (かいぎ),perusahaan / rapat,,NONAKTIF
+KJ-006,KANJI,1,社,On: シャ / Kun: やしろ,sha / yashiro,"perusahaan, kuil",会社員 (かいしゃいん) / 社員 (しゃいん),karyawan perusahaan / karyawan,Kun jarang dipakai.,NONAKTIF
+KJ-007,KANJI,1,員,On: イン,in,"anggota, petugas, pegawai",銀行員 (ぎんこういん) / 店員 (てんいん),pegawai bank / pelayan toko,,NONAKTIF
+KJ-008,KANJI,1,人,"On: ジン, ニン / Kun: ひと","jin, nin / hito",orang,日本人 (にほんじん) / 三人 (さんにん),orang Jepang / tiga orang,,NONAKTIF
+KJ-009,KANJI,2,本,On: ホン / Kun: もと,hon / moto,buku; asal; penghitung benda panjang,本 (ほん) / 日本 (にほん),buku / Jepang,,NONAKTIF
+KJ-010,KANJI,2,語,On: ゴ / Kun: かた-る,go / kata-ru,bahasa,日本語 (にほんご) / 英語 (えいご),bahasa Jepang / bahasa Inggris,,NONAKTIF
+KJ-011,KANJI,4,日,"On: ニチ, ジツ / Kun: ひ, -か","nichi, jitsu / hi, -ka","hari, matahari",日曜日 (にちようび) / 二日 (ふつか),hari Minggu / tanggal 2,"Bacaan tanggal bersifat khusus (ついたち, ふつか, みっか...).",NONAKTIF
+KJ-012,KANJI,4,時,On: ジ / Kun: とき,ji / toki,"jam, waktu",一時 (いちじ) / 時計 (とけい),pukul 1 / jam,,NONAKTIF
+KJ-013,KANJI,5,行,"On: コウ, ギョウ / Kun: い-く","kō, gyō / i-ku",pergi,行きます (いきます) / 銀行 (ぎんこう),pergi / bank,,NONAKTIF
+KJ-014,KANJI,5,来,"On: ライ / Kun: く-る, き-ます","rai / ku-ru, ki-masu",datang,来ます (きます) / 来週 (らいしゅう),datang / minggu depan,Kata kerja tak beraturan.,NONAKTIF
+BP-001,BUNPOU,1,N1は N2です,—,—,N1 adalah N2,わたしは かいしゃいんです。,Saya karyawan perusahaan.,"は dibaca ""wa"". です membuat kalimat sopan.",NONAKTIF
+BP-002,BUNPOU,1,N1は N2じゃ ありません,—,—,N1 bukan N2,サントスさんは せんせいじゃ ありません。,Santos bukan guru.,Bentuk lebih formal: ではありません.,NONAKTIF
+BP-003,BUNPOU,1,S か,—,—,Pertanyaan ya/tidak,ミラーさんは かいしゃいんですか。,Apakah Miller karyawan perusahaan?,Jawab: はい、そうです / いいえ、ちがいます. Nada naik di akhir.,NONAKTIF
+BP-004,BUNPOU,1,N1も N2です,—,—,N1 juga N2,わたしも がくせいです。,Saya juga pelajar/mahasiswa.,も menggantikan は.,NONAKTIF
+BP-005,BUNPOU,2,N1の N2,—,—,N2 milik/terkait N1,これは にほんごの ほんです。,Ini buku bahasa Jepang.,"Menyatakan kepemilikan, asal, atau jenis.",NONAKTIF
+BP-006,BUNPOU,2,これ / それ / あれ は N です,—,—,Ini / itu / itu (jauh) adalah N,あれは なんですか。,Itu apa?,"Berdiri sendiri, tanpa nomina setelahnya.",NONAKTIF
+BP-007,BUNPOU,2,この / その / あの N,—,—,N ini / itu / itu (jauh),この ほんは わたしのです。,Buku ini milik saya.,この/その/あの selalu diikuti nomina.,NONAKTIF
+BP-008,BUNPOU,3,ここ / そこ / あそこ は N です,—,—,Tempat ini / situ / sana adalah N,トイレは あそこです。,Toilet ada di sana.,Untuk menyatakan lokasi: N は tempat です.,NONAKTIF
+BP-009,BUNPOU,4,Vます / Vません / Vました / Vませんでした,—,—,"Bentuk sopan: non-lampau (positif/negatif), lampau (positif/negatif)",きのう べんきょうしませんでした。,Kemarin saya tidak belajar.,"ます untuk kebiasaan, masa kini, dan masa depan.",NONAKTIF
+BP-010,BUNPOU,4,N(waktu)に V,—,—,Melakukan sesuatu pada waktu tertentu,6じに おきます。,Saya bangun jam 6.,"Tidak memakai に dengan きのう, きょう, あした, いま, まいにち.",NONAKTIF
+BP-011,BUNPOU,4,N1から N2まで,—,—,Dari N1 sampai N2,9じから 5じまで はたらきます。,Saya bekerja dari jam 9 sampai jam 5.,,NONAKTIF
+BP-012,BUNPOU,5,N(tempat)へ いきます / きます / かえります,—,—,Pergi / datang / pulang ke N,あした だいがくへ いきます。,Besok saya pergi ke universitas.,"へ dibaca ""e"".",NONAKTIF
+BP-013,BUNPOU,5,N(alat)で / N(orang)と + V,—,—,Dengan alat/kendaraan N; bersama orang N,でんしゃで かいしゃへ いきます。,Saya pergi ke kantor naik kereta listrik.,Kendaraan pakai で; teman pakai と; berjalan kaki: あるいて.,NONAKTIF
+KW-001,KAIWA,1,はじめまして。わたしは ～です。どうぞ よろしく おねがいします。,—,Hajimemashite. Watashi wa ～ desu. Dōzo yoroshiku onegai shimasu.,"Perkenalkan, saya ～. Mohon bantuannya.",こちらこそ よろしく おねがいします。,"Saya juga, mohon bantuannya.",Perkenalan diri pertama kali.,NONAKTIF
+KW-002,KAIWA,1,しつれいですが、おなまえは？,—,"Shitsurei desu ga, onamae wa?","Maaf, boleh tahu nama Anda?",ミラーです。,Saya Miller.,Menanyakan nama dengan sopan.,NONAKTIF
+KW-003,KAIWA,1,～さんは なんさいですか。,—,～san wa nan-sai desu ka.,Berapa usia ～?,25さいです。,Saya 25 tahun.,Untuk orang yang lebih tua/dihormati: おいくつですか。,NONAKTIF
+KW-004,KAIWA,2,ほんの きもちです。,—,Hon no kimochi desu.,Ini sekadar tanda perhatian saya.,ありがとうございます。,Terima kasih.,Diucapkan saat memberi hadiah kecil.,NONAKTIF
+KW-005,KAIWA,2,これから おせわに なります。,—,Kore kara osewa ni narimasu.,Mulai sekarang saya mohon bantuan/bimbingan Anda.,こちらこそ よろしく。,Saya juga.,Diucapkan saat mulai bertetangga atau bekerja bersama.,NONAKTIF
+KW-006,KAIWA,2,これは なんですか。,—,Kore wa nan desu ka.,Ini apa?,それは えんぴつです。,Itu pensil.,,NONAKTIF
+KW-007,KAIWA,2,「～」は にほんごで なんですか。,—,「～」 wa nihongo de nan desu ka.,Apa bahasa Jepangnya 「～」?,「かさ」です。,Itu 「kasa」.,Berguna saat belajar kosakata baru.,NONAKTIF
+KW-008,KAIWA,3,すみません、トイレは どこですか。,—,"Sumimasen, toire wa doko desu ka.","Permisi, toilet di mana?",あそこです。,Di sana.,,NONAKTIF
+KW-009,KAIWA,3,これは いくらですか。,—,Kore wa ikura desu ka.,Ini berapa harganya?,500えんです。,500 yen.,500 = ごひゃく.,NONAKTIF
+KW-010,KAIWA,4,いま なんじですか。,—,Ima nan-ji desu ka.,Sekarang jam berapa?,9じ はんです。,Jam setengah sepuluh (09.30).,はん = setengah (30 menit).,NONAKTIF
+KW-011,KAIWA,5,どこへ いきますか。,—,Doko e ikimasu ka.,Pergi ke mana?,だいがくへ いきます。,Saya pergi ke universitas.,,NONAKTIF
